@@ -1,3 +1,9 @@
+libnginx-mod-http-uploadprogress (1:0.9.4-3+ubuntu26.04.1+deb.meiners.net+1.30.9) resolute; urgency=medium
+
+  * New upstream version 1.30.9
+
+ -- David Meiners <david@meiners.net>  Sun, 20 Dec 2026 01:16:18 +0000
+
 libnginx-mod-http-uploadprogress (1:0.9.4-3+ubuntu26.04.1+deb.meiners.net+1.30.8) resolute; urgency=medium
 
   * New upstream version 1.30.8
